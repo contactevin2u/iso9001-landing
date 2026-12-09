@@ -733,6 +733,167 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     related: ['iso-9001-mandatory-documents', 'iso-9001-management-review'],
   },
+  {
+    slug: 'iso-9001-home-medical-equipment-rental',
+    title: 'ISO 9001 for home medical equipment rental: the clauses that work differently',
+    seoTitle: 'ISO 9001 for Medical Equipment Rental Companies',
+    description:
+      'How ISO 9001:2015 applies to companies that rent hospital beds, oxygen concentrators and wheelchairs to patients at home: unit traceability, returns, installation records, complaints, and where MDA GDPMD applies separately.',
+    keywords: [
+      'ISO 9001 medical equipment rental',
+      'ISO 9001 home care company Malaysia',
+      'ISO 9001 equipment rental company',
+      'ISO 9001 traceability rental equipment',
+      'GDPMD vs ISO 9001',
+    ],
+    published: '2026-12-09',
+    updated: '2026-12-09',
+    summary: [
+      'A rental company sends the same physical unit to one home after another, so identification and traceability (8.5.2), the handling of returned units and the control of nonconforming outputs (8.7) carry more weight than in a business that sells each item once.',
+      'Clause 8.2.1 says customer communication includes handling customer property and setting contingency actions when relevant. For rental, that means a written scope of what the rental includes and what happens if a unit fails at home.',
+      'ISO/TC 176 guidance says post-delivery activities (8.5.5) can include technical support, routine maintenance and, in some cases, recall.',
+      'ISO 9001 certification is not GDPMD. MDA states that GDPMD is a requirement for the establishment licence of a distributor, and a management system certification audit is not a legal compliance audit.',
+    ],
+    body: [
+      { h2: 'Why a rental business reads ISO 9001 differently' },
+      {
+        p: 'Companies that offer [hospital bed rental](https://www.katil-hospital-bed.my/en/rent-hospital-bed/), oxygen concentrators or wheelchairs to patients at home sell a mix of product and service. ISO 9000 defines a **service** as an output of an organisation with at least one activity necessarily performed between the organisation and the customer. The equipment is a product, but the customer is also paying for delivery, set-up in the home, support during the rental and collection at the end. Then the same unit goes to the next home.',
+      },
+      {
+        p: 'That loop changes how several clauses play out. The clause numbers below are from ISO 9001:2015, which the Department of Standards Malaysia publishes as an identical Malaysian Standard (MS ISO 9001:2015). For the full clause-by-clause picture, see [ISO 9001 requirements](/iso-9001-requirements). ISO 9001:2026 was published in September 2026, and the certification body DNV says certified organisations will need to transition within three years. Our [ISO 9001:2026 transition guide](/iso-9001-2026-transition) covers what changes.',
+      },
+      { h2: 'Customer requirements: what the rental includes (8.2)' },
+      {
+        p: 'Clause 8.2.1 lists what communication with customers shall include:',
+      },
+      {
+        ul: [
+          'providing information relating to products and services;',
+          'handling enquiries, contracts or orders, including changes;',
+          'obtaining customer feedback relating to products and services, including customer complaints;',
+          'handling or controlling customer property;',
+          'establishing specific requirements for contingency actions, when relevant.',
+        ],
+      },
+      {
+        p: 'The ISO 9001 Auditing Practices Group, whose guidance papers are published by ISO and the International Accreditation Forum, lists the evidence auditors may look at here: quotations, order forms, order confirmations, delivery documentation, invoices, credit notes and correspondence. It also says product information on websites should be readily available, up to date and accurate.',
+      },
+      {
+        p: 'For a rental company, the scope of the rental is the core of 8.2. Which model is supplied, whether a mattress or accessories are part of the price, who pays for delivery and collection, and how service during the rental works should all be settled before the order is accepted. One example of a published service scope is this page on [what a hospital bed rental includes](https://www.katil-hospital-bed.my/en/answers/what-hospital-bed-rental-includes/), which sets out item by item what the monthly price covers and what has to be written on the quotation. (That service is run by AA Alive Sdn Bhd, the company behind this site.)',
+      },
+      {
+        p: 'Clause 8.2.3 requires you to review the requirements before you commit to supply, and to retain the results of that review and any new requirements. Item (e) of 8.2.1, contingency actions, is where a rental business decides in advance what happens if a unit fails in a patient\'s home: who the family calls, how quickly someone responds, and whether the unit is repaired on site or replaced.',
+      },
+      { h2: 'Suppliers, transporters and technicians (8.4)' },
+      {
+        p: 'ISO/TC 176 renamed the old "Purchasing" clause to "Control of externally provided processes, products and services" because not everything an organisation relies on is purchased in the traditional sense. The Auditing Practices Group notes that an external provider can be a supplier, partner, sister or parent organisation, or even a customer. You must retain records of the evaluation, selection, monitoring of performance and re-evaluation of external providers (8.4.1).',
+      },
+      {
+        p: 'In equipment rental, external providers can include the manufacturer or importer of the equipment, any outsourced delivery or transport, and any outsourced cleaning or repair work. The same paper warns that approving a supplier only because it holds a quality certificate may not be enough: the scope of that certificate should be reviewed, and purchase orders should refer to any applicable statutory or regulatory requirements.',
+      },
+      { h2: 'One unit, many homes: identification and traceability (8.5.2)' },
+      {
+        p: 'ISO 9001 requires unique identification of outputs when traceability is a requirement, with documented information retained as evidence. In a rental fleet, the practical way to meet this is to give every unit its own identifier, usually the manufacturer\'s serial number, and link every rental, return, cleaning, inspection and repair to it.',
+      },
+      {
+        p: 'For medical devices there is also a regulatory reason. Paragraph 26 of MDA\'s Good Distribution Practice for Medical Devices (GDPMD) requires an establishment to keep updated traceability records that include the make, model, batch number, serial number and quantity of devices, as appropriate, and to take measures to ensure traceability from the manufacturer or importer to the customer and to the patient. The records must be kept for the longest of: the period set by regulatory requirements, the device lifetime defined by the manufacturer, or no less than two years from the date the device is shipped. GDPMD also requires documented procedures for field corrective actions, field safety notices and recalls. A unit register that shows where each unit is today is what makes those procedures workable.',
+      },
+      { h2: 'Customer property, including customer information (8.5.3)' },
+      {
+        p: 'Clause 8.5.3 covers property belonging to customers or external providers. When such property is lost, damaged or otherwise found unsuitable for use, you must record it and communicate it to the owner. The Auditing Practices Group paper on scope and applicability gives "an organization that does not handle customer or supplier property, including customer information" as an example of when the clause may not apply. A home-care rental company handles home addresses and phone numbers, and may hold details of the patient\'s condition used to choose the right equipment, so the clause will usually apply. If some units in your fleet belong to another supplier, those units are external provider property under the same clause.',
+      },
+      { h2: 'Between rentals: preservation, cleaning and maintenance (8.5.4, 8.5.5)' },
+      {
+        p: 'Clause 8.5.4 is titled **Preservation**; the ISO/TC 176 correlation matrix maps it to "Preservation of product" in ISO 9001:2008. Clause 8.5.5 covers **post-delivery activities**. According to ISO/TC 176 guidance, based on customer agreements or other requirements, an organisation may be responsible for support after delivery, such as technical support, routine maintenance or, in some cases, recall. In rental, post-delivery support runs for the whole rental period, and preservation applies again every time a unit comes back.',
+      },
+      {
+        p: 'GDPMD is direct about returns: paragraph 24 requires a documented procedure for handling returned medical devices, which "shall be treated as a non-conforming medical device". Paragraph 16 asks for special arrangements, documented, for the control of contaminated or potentially contaminated medical devices. For active medical devices, paragraph 28 requires documented procedures for installation, testing, commissioning and maintenance in accordance with MS 2058, the Malaysian code of practice for good engineering maintenance of active medical devices, plus acceptance criteria and maintenance service records.',
+      },
+      {
+        p: 'Put together, a workable return-to-release process looks like this: the collected unit is tagged as not yet released; it is cleaned to a defined method; it is inspected and, for powered equipment such as the machines used in [oxygen concentrator rental](https://oxygen-concentrator.my/en/rent-oxygen-concentrator/), function-tested against written acceptance criteria; and only then is it released to stock. ISO 9001 clause 8.6 requires records of release, including evidence of conformity with the acceptance criteria and traceability to the person who authorised it.',
+      },
+      { h2: 'Delivery and installation at the patient\'s home' },
+      {
+        p: 'Setting up a bed or a machine in a home, and showing the family how to use it, happens at the point of contact with the customer. The Auditing Practices Group paper on service organisations explains that processes delivered in real time at the organisation-customer interface can rarely be verified before the customer receives them, so they need to be validated, and staff need the right tools, training and authority. ISO/TC 176 notes that the requirement to validate processes now sits in clause 8.5.1.',
+      },
+      {
+        p: 'GDPMD paragraph 23 adds delivery records for medical devices: documentation showing the date, the device name, the quantity, the batch or lot number and/or model and serial number, and the name and address of the distributor and the addressee, with delivery transactions kept as proof of supply. It also requires user and service manuals and other relevant documents from the manufacturer to be provided to the customer. Planning the delivery belongs in the same process. The same operator\'s page on [hospital bed delivery time and cost](https://www.katil-hospital-bed.my/en/answers/hospital-bed-delivery-time-and-cost/) lists what it confirms before setting a delivery slot: stock, postcode, access to the home, the payment arrangement and a slot agreed in writing.',
+      },
+      { h2: 'Monitoring and measuring resources (7.1.5)' },
+      {
+        p: 'Clause 7.1.5 requires evidence that monitoring and measuring resources are fit for purpose. Where measurement traceability is a requirement, or you consider it essential to confidence in your results, measuring equipment must be calibrated or verified, identified and safeguarded (7.1.5.2). The Auditing Practices Group stresses that the level of control depends on how the equipment is used, and that having no equipment that needs calibration does not by itself make the clause non-applicable.',
+      },
+      {
+        p: 'In a rental workshop, this clause covers any instrument used to decide whether a returned unit can be released: test equipment for powered devices, gauges, and the checklists themselves. GDPMD paragraph 28 also requires equipment used for testing, maintenance and conservation of medical devices to be calibrated or verified at specific intervals.',
+      },
+      { h2: 'Complaints, nonconforming outputs and corrective action (8.7, 10.2)' },
+      {
+        p: 'There is no single ISO 9001 clause on complaints. The Auditing Practices Group links complaint handling to clauses 5.1.2, 8.2.1 c), 9.1.2, 9.1.3, 9.3 and 10.2.1, and points to ISO 10002 as guidance (not requirements) for a complaints-handling process. For service processes that involve the customer directly, its service organisations paper says auditors look at whether staff are empowered to decide what to do, for example to stop the service, replace it or offer an alternative, and at the identification, segregation and replacement of the service equipment involved.',
+      },
+      {
+        p: 'For a rental company, that translates into a simple rule: a unit that fails in a home is replaced, and the faulty unit is tagged and kept apart until it is investigated. Clause 8.7 requires records of the nonconformity, the actions taken, any concessions and who decided. Clause 10.2.2 requires records of the nature of nonconformities, the actions taken and the results of corrective action. Our guide to [nonconformity and corrective action](/blog/iso-9001-nonconformity-corrective-action) covers root cause and the difference between a correction and a corrective action.',
+      },
+      {
+        p: 'GDPMD paragraph 38 sets its own complaint rules for medical devices: a documented complaint procedure, and every complaint about a defective device recorded and thoroughly investigated, with records of the investigation and follow-up actions.',
+      },
+      {
+        p: 'Clause 9.1.3 also asks you to analyse and evaluate data, including data on customer satisfaction. Rental and delivery records are a ready source. For an example of an operator analysing its own completed orders, with its methods and limits stated, see the same operator\'s [home-care equipment operations report](https://www.katil-hospital-bed.my/en/data/malaysia-home-care-report-2026/), which covers rental duration, delivered orders and regional coverage.',
+      },
+      { h2: 'GDPMD is a separate legal requirement' },
+      {
+        p: 'GDPMD (MDA/RR No 1, first revision November 2015) is made under Appendix 4 of Schedule 3 of the Medical Device Regulations 2012. It applies to authorised representatives of foreign manufacturers, importers and distributors of medical devices in Malaysia, and does not cover manufacturers and retailers. MDA states that GDPMD is a requirement for the establishment licensing of a distributor, and that a distributor shall obtain an establishment licence. Section 15(1) of the Medical Device Act 2012 (Act 737), as MDA summarises it, says no establishment shall import, export or place in the market any registered medical device without that licence.',
+      },
+      {
+        p: 'GDPMD certification is carried out by a conformity assessment body registered with MDA, and GDPMD itself states that certification to it does not imply compliance with any written law. On the ISO side, the Auditing Practices Group quotes ISO/IEC 17021-1: a management system certification audit is not a legal compliance audit. So an ISO 9001 certificate does not replace GDPMD or the establishment licence, and GDPMD does not replace ISO 9001 when a customer or tender asks for it.',
+      },
+      {
+        p: 'Whether your rental company falls under GDPMD depends on your role. GDPMD defines a distributor as a person in the supply chain who, on its own behalf, places a medical device on the market and furthers its availability to the end user. Confirm your position with MDA. Many GDPMD paragraphs, such as management review, document control, complaints, internal audit and corrective action, overlap with ISO 9001, so one management system can be designed to cover both. For the GDPMD side, our sister site covers [GDPMD certification and MDA establishment licence support](https://www.gdpmd.my/).',
+      },
+      { h2: 'Where to start' },
+      {
+        ol: [
+          'Write the scope of your QMS around what you actually do: rental, sale, delivery, set-up, servicing and collection.',
+          'Build a unit register: one line per serial number, with every rental, return, cleaning, inspection and repair linked to it.',
+          'Write the return-to-release procedure and its acceptance criteria, and name who may release a unit.',
+          'Use a delivery and set-up checklist that the customer signs at the home.',
+          'Log every complaint and every unit failure, and review them for corrective action and at management review.',
+          'Check your records against [ISO 9001 mandatory documents and records](/blog/iso-9001-mandatory-documents).',
+        ],
+      },
+      { h2: 'Sources' },
+      {
+        ul: [
+          'ISO/TC 176/SC 2: [Guidance on the requirements for documented information of ISO 9001:2015](https://committee.iso.org/files/live/sites/tc176sc2/files/documents/ISO%209001%202015%20-%20Implementation%20guidance%20docs/ISO9001_2015_Guidance_on_Documented_Information.docx) (records required by 7.1.5, 8.2.3, 8.4.1, 8.5.2, 8.5.3, 8.6, 8.7 and 10.2.2).',
+          'ISO/TC 176/SC 2: [ISO 9001:2015 frequently asked questions](https://committee.iso.org/files/live/sites/tc176sc2/files/documents/ISO%209001%202015%20-%20Implementation%20guidance%20docs/ISO9001_2015_Frequently_Asked_Questions.docx) (8.4 naming, validation in 8.5.1, post-delivery activities in 8.5.5).',
+          'ISO/TC 176/SC 2: [Correlation matrices between ISO 9001:2008 and ISO 9001:2015](https://committee.iso.org/files/live/sites/tc176sc2/files/documents/ISO%209001%202015%20-%20Implementation%20guidance%20docs/ISO9001_2015_Correlation_Matrices.docx) (clause titles).',
+          'ISO 9001 Auditing Practices Group: [Customer communication](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-CustomerCommunication.pdf) (text of 8.2.1), [Service organizations](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-ServiceOrganizations.pdf), [External providers](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-ExternalProviders.pdf), [Scope and applicability](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-Scope%20and%20app%20rev%2012-01-2023%20ed1.pdf), [Monitoring and measuring resources](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-MonitoringMeasuring.pdf), [Measurement traceability](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-MeasurementTraceability.pdf), [Customer complaints](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-CustomerComplaints.pdf) and [Statutory and regulatory requirements](https://committee.iso.org/files/live/sites/tc176/files/PDF%20APG%20New%20Disclaimer%2012-2023/ISO-TC%20176-TF_APG-StatutoryRegulatory.pdf).',
+          'Department of Standards Malaysia: [MS ISO 9001:2015, Quality management systems - Requirements (ISO 9001:2015, IDT)](https://seal.matrade.gov.my/neuaxis-e/Record/0000036481/Description), library record.',
+          'Medical Device Authority: [Good Distribution Practice for Medical Devices, MDA/RR No 1, November 2015](https://www.mda.gov.my/index.php/documents/guidance-documents/1781-good-distribution-practice-for-medical-devices-gdpmd/file) (paragraphs 2, 3, 16, 23, 24, 26, 28 and 38).',
+          'Medical Device Authority: [FAQ](https://www.mda.gov.my/index.php/faq/tags) and [establishment licence information](https://www.mda.gov.my/index.php/industry/establishment-licence/establishment-license-information) (GDPMD and the distributor establishment licence; section 15(1) of Act 737).',
+          'DNV: [The new edition of ISO 9001 is released](https://www.dnv.com/ca/news/2026/ba_new-edition-of-the-quality-management-system-standard-iso-9001-released/) (ISO 9001:2026 publication and three-year transition).',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does an ISO 9001 certificate meet the MDA GDPMD requirement?',
+        a: 'No. GDPMD is a separate regulatory requirement under the Medical Device Regulations 2012, certified by a conformity assessment body registered with MDA. An ISO 9001 certification audit is not a legal compliance audit, so it does not replace GDPMD or the MDA establishment licence.',
+      },
+      {
+        q: 'Does ISO 9001 require a serial number on every rental unit?',
+        a: 'ISO 9001 requires unique identification of outputs when traceability is a requirement. For medical devices, GDPMD traceability records include the serial number as appropriate. In practice, a rental fleet is hard to control without tracking each unit by its own identifier.',
+      },
+      {
+        q: 'Is a returned rental unit a nonconforming output?',
+        a: 'GDPMD says returned medical devices shall be treated as nonconforming. Under ISO 9001, you define the acceptance criteria a returned unit must meet and keep a record of who released it before it goes to the next customer.',
+      },
+      {
+        q: 'Is customer information covered by ISO 9001 clause 8.5.3?',
+        a: 'Yes, it can be. The ISO 9001 Auditing Practices Group treats customer information as customer property when it explains when clause 8.5.3 may not apply.',
+      },
+    ],
+    related: ['iso-9001-nonconformity-corrective-action', 'iso-9001-mandatory-documents'],
+  },
 ]
 
 export function getPost(slug: string) {

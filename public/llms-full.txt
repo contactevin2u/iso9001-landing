@@ -1,6 +1,6 @@
 # ISO 9001 Malaysia (isoconsultantmalaysia.com) — full text
 
-Last updated: 2026-09-24
+Last updated: 2026-12-09
 
 ## Who we are
 ISO 9001 Malaysia is the ISO consulting service of AA Alive Sdn Bhd (SSM 1204108-D), a Malaysian company founded in 2016 by Evin Lim, who is its Managing Director. We help organisations implement an ISO 9001:2015 quality management system (QMS) and prepare for certification. Certification itself is carried out by an accredited certification body (CB) after its own audit; we do not issue certificates.
@@ -87,6 +87,7 @@ Timeline: there is no fixed duration. It depends on the organisation's readiness
 - ISO 9001 does not grade nonconformities; certification bodies classify them as major or minor under ISO/IEC 17021-1. A major nonconformity must be closed and verified before a certification decision; a minor one needs an accepted corrective action plan. A correction fixes the instance, a corrective action removes the cause. Source: https://isoconsultantmalaysia.com/blog/iso-9001-nonconformity-corrective-action
 - Quality objectives (clause 6.2) must be measurable, consistent with the quality policy, monitored, communicated and updated, each with a plan stating what, resources, who, when and how results are evaluated. Source: https://isoconsultantmalaysia.com/blog/iso-9001-quality-objectives-examples
 - ISO 9001 (quality), ISO 14001 (environment) and ISO 45001 (occupational health and safety) share the ISO Harmonized Structure, so they can run as one integrated management system. ISO 45001 replaced OHSAS 18001. Source: https://isoconsultantmalaysia.com/blog/iso-9001-vs-iso-14001-vs-iso-45001
+- For home medical equipment rental companies, the ISO 9001:2015 clauses that need most attention are customer communication and the rental scope (8.2.1), external providers (8.4), unique identification of each unit when traceability is a requirement (8.5.2), customer property including customer information (8.5.3), preservation and post-delivery activities (8.5.4, 8.5.5), release records (8.6), monitoring and measuring resources (7.1.5), and nonconforming outputs and corrective action (8.7, 10.2). MDA's GDPMD (MDA/RR No 1) is a separate regulatory requirement for the establishment licence of a distributor; it treats returned medical devices as nonconforming. An ISO 9001 certification audit is not a legal compliance audit. Source: https://isoconsultantmalaysia.com/blog/iso-9001-home-medical-equipment-rental
 
 ## Contact
 - Phone / WhatsApp: +60 10-206 2070
@@ -108,6 +109,7 @@ Timeline: there is no fixed duration. It depends on the organisation's readiness
 - /blog/iso-9001-nonconformity-corrective-action — ISO 9001 nonconformity and corrective action: major vs minor, root cause
 - /blog/iso-9001-quality-objectives-examples — ISO 9001 quality objectives: examples by department
 - /blog/iso-9001-vs-iso-14001-vs-iso-45001 — ISO 9001 vs ISO 14001 vs ISO 45001: which standard you need
+- /blog/iso-9001-home-medical-equipment-rental — ISO 9001 for home medical equipment rental: the clauses that work differently
 - /about — company and founder
 - /media — media appearances
 
