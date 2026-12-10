@@ -2,7 +2,7 @@
 
 > ISO 9001:2015 quality management system (QMS) consultancy in Malaysia, provided by AA Alive Sdn Bhd (SSM 1204108-D) since 2016. We prepare organisations for certification by an accredited certification body; we do not issue certificates ourselves.
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 ## Company
 - Legal name: AA Alive Sdn Bhd
@@ -52,6 +52,7 @@ The first consultation is free and without obligation (WhatsApp, phone or video)
 - Blog: ISO 9001 quality objectives: examples by department: https://isoconsultantmalaysia.com/blog/iso-9001-quality-objectives-examples
 - Blog: ISO 9001 vs ISO 14001 vs ISO 45001: which standard you need: https://isoconsultantmalaysia.com/blog/iso-9001-vs-iso-14001-vs-iso-45001
 - Blog: ISO 9001 for home medical equipment rental: traceability, returns, installation records and GDPMD: https://isoconsultantmalaysia.com/blog/iso-9001-home-medical-equipment-rental
+- Blog: ISO 45001 and patient handling: OSHA 1994 section 18B, DOSH manual handling guidance, hierarchy of controls and records: https://isoconsultantmalaysia.com/blog/iso-45001-patient-handling-manual-handling
 - About: https://isoconsultantmalaysia.com/about
 - Media coverage: https://isoconsultantmalaysia.com/media
 - Full text version: https://isoconsultantmalaysia.com/llms-full.txt
