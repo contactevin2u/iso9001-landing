@@ -706,7 +706,7 @@ export const BLOG_POSTS: BlogPost[] = [
         p: 'An IMS runs two or three standards as one system: one manual, one set of shared procedures, one internal audit programme and one management review. Many certification bodies can also run combined audits. Companies choose an IMS to reduce duplicated paperwork and to manage quality, environment and safety decisions together.',
       },
       {
-        p: 'If you already hold ISO 9001, adding ISO 14001 or ISO 45001 builds on the shared clauses you have in place. The new work is mostly in the standard-specific parts: environmental aspects and compliance obligations, or hazard identification, worker consultation and emergency preparedness.',
+        p: 'If you already hold ISO 9001, adding ISO 14001 or ISO 45001 builds on the shared clauses you have in place. The new work is mostly in the standard-specific parts: environmental aspects and compliance obligations, or hazard identification, worker consultation and emergency preparedness. For hazard identification worked through in one setting, see how [ISO 45001 applies to patient handling in care homes and home care](/blog/iso-45001-patient-handling-manual-handling).',
       },
       { h2: 'Where to go next' },
       {
@@ -893,6 +893,190 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
     related: ['iso-9001-nonconformity-corrective-action', 'iso-9001-mandatory-documents'],
+  },
+  {
+    slug: 'iso-45001-patient-handling-manual-handling',
+    title: 'ISO 45001 and patient handling: treating lifts and transfers as an occupational hazard',
+    seoTitle: 'ISO 45001 Patient Handling: Lifting and Transfer Risks',
+    description:
+      'How a care home, clinic or home-care provider in Malaysia manages patient lifting and transfers under ISO 45001: OSHA 1994 section 18B, DOSH manual handling guidance, the hierarchy of controls and the records to keep.',
+    keywords: [
+      'ISO 45001 patient handling',
+      'ISO 45001 care home Malaysia',
+      'manual handling risk assessment Malaysia',
+      'OSHA 1994 section 18B risk assessment',
+      'hierarchy of controls patient transfer',
+    ],
+    published: '2026-12-10',
+    updated: '2026-12-10',
+    summary: [
+      'DOSH defines manual handling as force exerted by a person in lifting, lowering, pushing, pulling, carrying, holding or restraining a person, animal or object, so moving a patient is a manual handling task in the same sense as moving a carton.',
+      'Since 1 June 2024 the Occupational Safety and Health Act 1994 applies to all places of work in Malaysia, with three exclusions, and section 18B requires every employer to conduct a risk assessment and to implement the risk control it shows is needed.',
+      'ISO 45001:2018 clause 8.1.2 is titled "Eliminating hazards and reducing OH&S risks". The hierarchy of controls runs from elimination and substitution through engineering and administrative controls to personal protective equipment.',
+      'For patient transfers, the evidence trail is the risk assessment, the handling plan for each person, training records, equipment maintenance records and incident reports.',
+    ],
+    body: [
+      { h2: 'Why patient handling belongs in an OH&S management system' },
+      {
+        p: 'A care home, a clinic or a home-care provider moves people all day: out of bed, into a chair, onto a toilet, into a car. The Department of Occupational Safety and Health (DOSH) defines manual handling in its Guidelines for Manual Handling at Workplace 2018 as any activity requiring the use of force exerted by a person in lifting, lowering, pushing, pulling, carrying, holding or restraining "a person, animal or any objects". The same guidelines say manual handling activities contribute to 40% of reported musculoskeletal disorder cases in Malaysia.',
+      },
+      {
+        p: 'The UK Health and Safety Executive (HSE) says in its care home guidance, HSG220, that a significant number of injuries to care home staff are caused by moving and handling people. It lists three results of poor practice: back pain and musculoskeletal disorders, accidents that can injure both the employee and the resident, and discomfort and a lack of dignity for the resident.',
+      },
+      {
+        p: 'ISO 45001:2018 defines a **hazard** as a "source with a potential to cause injury and ill health". A transfer done by hand fits that definition. The standard says it applies to any organisation regardless of its size, type and activities, so a ten-bed nursing home can use it as well as a factory. If you are still deciding between standards, see [ISO 9001 vs ISO 14001 vs ISO 45001](/blog/iso-9001-vs-iso-14001-vs-iso-45001).',
+      },
+      {
+        note: 'Edition check: on 10 December 2026 the ISO catalogue listed ISO 45001:2018 as the published edition, last reviewed and confirmed in 2024, with one amendment, and listed a draft, ISO/DIS 45001, as the next version under development. The clause numbers in this article are from the 2018 edition.',
+      },
+      { h2: 'The law in Malaysia: OSHA 1994 after the 2022 amendment' },
+      {
+        p: 'The Occupational Safety and Health (Amendment) Act 2022 (Act A1648) came into operation on 1 June 2024, the date appointed by the Minister of Human Resources in gazette notification P.U. (B) 128. Section 1(2) of the amended Occupational Safety and Health Act 1994 (Act 514) says the Act applies to all places of work throughout Malaysia, including the public services and statutory authorities. The First Schedule lists the work it does not apply to: domestic employment of a domestic servant within the meaning of the Employment Act 1955, the armed forces, and work on board ships governed by the merchant shipping ordinances.',
+      },
+      {
+        p: 'For an employer in care, these sections matter most:',
+      },
+      {
+        ul: [
+          '**Section 15**: the duty to ensure, so far as is practicable, the safety, health and welfare at work of all employees. It extends to safe plant and systems of work, and to the information, instruction, training and supervision employees need.',
+          '**Section 16**: a written safety and health policy, revised as often as appropriate and brought to the notice of all employees, except in such cases as may be prescribed.',
+          '**Section 18B**: every employer, self-employed person or principal shall conduct a risk assessment of the safety and health risk posed to any person who may be affected by the undertaking at the place of work. Where the assessment indicates that risk control is required, the control shall be implemented.',
+          '**Section 19**: contravening section 15, 16, 17, 18, 18A or 18B is an offence, with a fine not exceeding RM500,000, imprisonment for up to two years, or both.',
+          '**Section 29A**: an employer with five or more employees at a place of work that is not in a class gazetted under section 29(1) shall appoint one employee as occupational safety and health coordinator.',
+          '**Section 30**: a safety and health committee where forty or more persons are employed at the place of work, or where the Director General directs.',
+        ],
+      },
+      {
+        p: 'ISO 45001 lists the fulfilment of legal requirements among the intended outcomes of the management system, and clause 6.1.3 is titled "Determination of legal requirements and other requirements". For a Malaysian care provider, the sections above go on that list. Two of the ergonomics guidelines DOSH publishes support the risk assessment: the Guidelines for Manual Handling at Workplace 2018 and the Guidelines on Ergonomics Risk Assessment at Workplace 2017. The scope statement of the 2018 guidelines refers to the industries listed in the schedule of the Act at that time. It was written before the amendment that extended the Act to all places of work.',
+      },
+      { h2: 'Where transfers sit in the ISO 45001 clauses' },
+      {
+        p: 'The clause titles below are from the contents page of ISO 45001:2018. The right-hand column is how each one applies to moving people.',
+      },
+      {
+        table: {
+          head: ['Clause', 'Title in ISO 45001:2018', 'Applied to patient handling'],
+          rows: [
+            ['5.4', 'Consultation and participation of workers', 'The carers and nurses who do the transfers take part in assessing them and in choosing equipment.'],
+            ['6.1.2', 'Hazard identification and assessment of risks and opportunities', 'Every type of transfer and every other handling task is listed and assessed.'],
+            ['6.1.3', 'Determination of legal requirements and other requirements', 'OSHA 1994 and the DOSH guidelines you follow are identified and kept up to date.'],
+            ['7.2', 'Competence', 'Staff are trained and checked on the techniques and equipment they use.'],
+            ['8.1.2', 'Eliminating hazards and reducing OH&S risks', 'Controls are chosen in order of the hierarchy of controls.'],
+            ['8.1.3', 'Management of change', 'A new resident, a change in a person\'s mobility or a new piece of equipment triggers a fresh look at the assessment.'],
+            ['8.1.4', 'Procurement', 'Handling equipment is bought or rented against stated requirements.'],
+            ['8.2', 'Emergency preparedness and response', 'Falls and evacuations are planned for, because they are also handling tasks.'],
+            ['9.1, 9.2', 'Monitoring, measurement, analysis and performance evaluation; Internal audit', 'Someone checks that the planned methods are the ones used on the floor.'],
+            ['10.2', 'Incident, nonconformity and corrective action', 'Injuries and near-misses during transfers are investigated and acted on.'],
+          ],
+        },
+      },
+      {
+        p: 'Home-care providers should read two definitions closely. A **worker** in ISO 45001 is a person performing work or work-related activities that are under the control of the organisation, and the notes to that definition include agency workers and workers of external providers. A **workplace** is a "place under the control of the organization where a person needs to be or to go for work purposes", with a note that the organisation\'s responsibilities for a workplace depend on its degree of control over it. A client\'s bedroom is not yours to rebuild, but the method, the equipment and the number of staff you send are within your control.',
+      },
+      { h2: 'Hazard identification: more than the lift itself' },
+      {
+        p: 'The DOSH manual handling guidelines describe three ways to identify hazards: an observation or walk-through survey, interviews with the employees who do the task, and a review of existing documents such as procedures, accident and near-miss reports, medical records and complaints about musculoskeletal injuries. They add a musculoskeletal pain and discomfort survey as an early indicator, and say that risk assessments should be conducted in consultation with the employees who perform the tasks.',
+      },
+      {
+        p: 'The guidelines give assessment methods for lifting and lowering, repetitive lifting, lifting with a twisted posture, pushing and pulling, handling while seated and carrying. Two points in them carry over directly to care work. First, there is no weight threshold at which a manual handling operation changes from safe to unsafe. Second, individual employees may be at significant risk, for example pregnant workers, young workers, those new to the job, or those with a significant health problem or a recent injury.',
+      },
+      {
+        p: 'The case studies in the DOSH guidelines come from industry, so for the person being moved it helps to borrow from HSG220. It says the risk assessment and care plan for an individual resident should cover, day and night:',
+      },
+      {
+        ul: [
+          'what the resident is able and unable to do independently;',
+          'how far the resident can support their own weight, and other relevant factors such as pain, disability, spasm, fatigue, tissue viability or a tendency to fall;',
+          'how far the resident can take part in or cooperate with transfers;',
+          'whether the resident needs help to reposition or sit up in bed or in a chair, and how that will be done;',
+          'the specific equipment to be used, including the type of bed, bath and chair, and the type of hoist and sling;',
+          'the assistance needed for each type of transfer, including the number of staff;',
+          'moving and handling in emergencies, such as a fire evacuation or a fall.',
+        ],
+      },
+      {
+        p: 'HSG220 also warns that a resident\'s needs and abilities can change over the course of a day, and that care homes have significant "non-people" handling risks in the laundry, kitchen, stores, cleaning and maintenance. The same applies to equipment that travels with a patient. Pushing a wheelchair is a pushing and pulling task. Taking someone to a clinic appointment means folding a wheelchair and lifting it into a vehicle, so the weight of the chair and how it folds belong in the assessment; a [lightweight folding electric wheelchair](https://travelwheelchair.my/) is one type sold for car-boot travel. A cylinder supplied under an [oxygen cylinder rental](https://sewamesinoksigen.my/products/oxygen-cylinder-rental/) arrangement is a load too, whenever staff carry or reposition it. (Both sites are run by AA Alive Sdn Bhd, the company behind this site.)',
+      },
+      { h2: 'The hierarchy of controls applied to transfers' },
+      {
+        p: 'DOSH\'s Guidelines for Hazard Identification, Risk Assessment and Risk Control (HIRARC) 2008 define the hierarchy of control as the established priority order for the types of measures used to control risks. They start with elimination and substitution at the source of the hazard, then engineering controls, then administrative controls, and call personal protective equipment the least desirable control. BSI describes the same five levels in its explanation of occupational health and safety management systems: elimination, substitution, engineering controls, administrative controls and personal protective equipment, moving to the next level down only when the one above is not feasible.',
+      },
+      {
+        table: {
+          head: ['Level', 'What it can look like for patient transfers'],
+          rows: [
+            ['Elimination', 'The person moves without being lifted. HSG220 lists helping a resident sit up in bed, and helping a resident stand from the bed, among the tasks where an electric profiling bed significantly reduces the risk of injury.'],
+            ['Substitution', 'A manual lift is replaced by a different method: a hoist and sling, a transfer board from seat to wheelchair, or a slide sheet.'],
+            ['Engineering controls', 'Hoists, standing aids, height-adjustable beds and baths, support rails, and the environment itself. HSG220 names flooring, ramps, lighting and space restrictions.'],
+            ['Administrative controls', 'A written handling plan for each person, the number of carers for each transfer, practical training, supervision and periodic review.'],
+            ['Personal protective equipment', 'The last resort. The DOSH manual handling guidelines do not recommend back support belts unless the employee is advised and supervised by the treating physician.'],
+          ],
+        },
+      },
+      {
+        p: 'HSE\'s list of equipment a care provider may need includes hoists, slings of different types and sizes, slide sheets, transfer boards, turntables, electric profiling beds, wheelchairs, handling belts, lifting cushions and bed levers. Several of these come in versions for home use. [Patient transfer chairs and hoists](https://transferchair.my/) are sold or rented for moving a person between bed, wheelchair, toilet and car, and this guide to the [electric hospital bed](https://www.katil-hospital-bed.my/en/electric-hospital-bed/) explains what the motors on home-care beds move. Where a person can control a powered chair, the carer no longer pushes, and [electric wheelchair rental](https://ewheelchair.my/en/electric-wheelchair-rental-malaysia) is one way to meet a short-term need. (These sites are also run by AA Alive Sdn Bhd, the company behind this site.)',
+      },
+      {
+        p: 'Three cautions from the same sources. HSE says equipment should be introduced only after an assessment and used in accordance with the care plan and the manufacturer\'s instructions. It also says an across-the-board "no lifting" policy overlooks the needs of the individual and the benefit to them of appropriate help with mobility. And new equipment brings new hazards: HSG220 notes that electric profiling beds are significantly heavier than standard beds, that cables can be damaged or become a trip hazard, and that people can be trapped in moving parts. That is what clause 8.1.3, management of change, is for. The DOSH guidelines make the same point about powered equipment in general: it must be combined with employee training, a maintenance programme and compliance with safety precautions.',
+      },
+      { h2: 'Records an auditor will ask to see' },
+      {
+        p: 'ISO 45001 defines documented information as information the organisation is required to control and maintain, and says it can refer to evidence of results achieved, that is, records. Clause 7.5 covers how documented information is created, updated and controlled. For patient handling, an auditor following the trail from hazard to control will expect to find:',
+      },
+      {
+        ol: [
+          '**The risk assessment.** The HIRARC guidelines say each HIRARC must be fully documented, signed by the person in charge of the area, approved by the employer and communicated to employees, with a review every three years or whenever processes or activities change. They ask for assessment records to be kept for at least three years.',
+          '**A handling plan for each person**, covering the points listed above, kept where staff can reach it. HSE describes the common practice of keeping the assessment in the care plan with a quick reference guide in a convenient place.',
+          '**Training records.** HSG220 says training for some tasks needs practical instruction, demonstration and practice, such as safe use of a hoist and sling or a two-person handling task.',
+          '**Equipment records.** HSE lists failure of equipment due to lack of maintenance or inspection among the common problems with hoists. A register that identifies each unit and its maintenance history answers this; our article on [ISO 9001 for home medical equipment rental](/blog/iso-9001-home-medical-equipment-rental) covers unit identification in detail.',
+          '**Incident, near-miss and discomfort reports**, with the investigation and the corrective action taken. The same logic as [nonconformity and corrective action](/blog/iso-9001-nonconformity-corrective-action) in ISO 9001 applies.',
+          '**Evidence of consultation**: minutes of the safety and health committee where section 30 applies, or the work of the coordinator under section 29A.',
+          '**Monitoring.** HSG220 says monitoring should include checks that staff are using safe practices and should identify whether further instruction, training or supervision is required.',
+        ],
+      },
+      {
+        p: 'On retention, the DOSH manual handling guidelines are stricter than HIRARC: records generated under them should be kept for not less than five years, except assessment and investigation reports, which should be kept for not less than thirty years. If you already run internal audits for a quality system, the method in our [ISO 9001 internal audit checklist](/blog/iso-9001-internal-audit-checklist) carries over, with these records as the sample.',
+      },
+      {
+        p: 'ISO 45001 is candid about its limits. Its introduction says that adopting the standard will not in itself guarantee prevention of work-related injury and ill health, and its scope says it does not state specific criteria for OH&S performance. The standard gives the structure. The handling methods come from the assessment you do for your own people, residents and rooms.',
+      },
+      { h2: 'Sources' },
+      {
+        ul: [
+          'ISO: [ISO 45001:2018, Occupational health and safety management systems - Requirements with guidance for use](https://www.iso.org/standard/63787.html), catalogue page (edition status), and the [publisher sample of the standard](https://cdn.standards.iteh.ai/samples/63787/d11ebcad88d1415cb6c60ded136e0e03/ISO-45001-2018.pdf) (contents page, introduction, scope, and definitions 3.3, 3.6, 3.19 and 3.24).',
+          'Department of Occupational Safety and Health: [Occupational Safety and Health Act 1994 (Act 514), reprint as at 1 June 2024](https://dosh.gov.my/wp-content/uploads/2025/01/Occupational-Safety-and-Health-Act-1994-Act-514_Reprint-Version-1.6.2024_English.pdf) (sections 1, 15, 16, 18B, 19, 29A and 30, and the First Schedule).',
+          'Federal Government Gazette: [P.U. (B) 128, appointment of date of coming into operation of Act A1648](https://dosh.gov.my/wp-content/uploads/2024/10/Pemberitahuan-Tarikh-Kuat-Kuasa-Akta-A1648-PUB-128-2024.pdf), 2 April 2024.',
+          'Department of Occupational Safety and Health: [Guidelines for Manual Handling at Workplace 2018](https://dosh.gov.my/wp-content/uploads/2024/10/Guidelines-for-Manual-Handling-at-Workplace-2018.pdf) (sections 1.0, 1.2, 2.2, 5.1 to 5.3, 6.2.3, 6.3.11 and 6.4.5), and the [list of DOSH ergonomics guidelines](https://dosh.gov.my/en/perundangan/garis-panduan/ergonomik/).',
+          'Department of Occupational Safety and Health: [Guidelines for Hazard Identification, Risk Assessment and Risk Control (HIRARC) 2008](https://dosh.gov.my/wp-content/uploads/2026/05/Guidelines-for-Hazard-Identification-Risk-Assessment-and-Risk-Control-HIRARC-2008.pdf) (sections 5 and 6).',
+          'Health and Safety Executive (UK): [Health and safety in care homes, HSG220, second edition 2014](https://books.hse.gov.uk/gempdf/hsg220.pdf) (chapter 3, Moving and handling).',
+          'Health and Safety Executive (UK): [Moving and handling in health and social care: moving and handling equipment](https://www.hse.gov.uk/healthservices/moving-handling/moving-handling-equipment.htm).',
+          'BSI: [What are the risks and opportunities in an occupational health and safety management system?](https://knowledge.bsigroup.com/articles/what-are-the-risks-and-opportunities-in-an-occupational-health-and-safety) (hierarchy of controls).',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does ISO 45001 apply to a care home or a home-care agency?',
+        a: 'Yes. The scope of ISO 45001:2018 says it is applicable to any organisation regardless of its size, type and activities. It does not set specific performance criteria, so the handling methods come from your own risk assessment.',
+      },
+      {
+        q: 'Is a risk assessment for patient handling required by law in Malaysia?',
+        a: 'Section 18B of the Occupational Safety and Health Act 1994, in force since 1 June 2024, requires every employer to conduct a risk assessment of the safety and health risk posed to any person who may be affected by the undertaking at the place of work, and to implement the risk control it shows is needed. DOSH defines manual handling to include lifting, pushing, pulling or holding a person.',
+      },
+      {
+        q: 'Is a patient\'s home a workplace under ISO 45001?',
+        a: 'ISO 45001 defines a workplace as a place under the control of the organisation where a person needs to be or to go for work purposes, and notes that the organisation\'s responsibilities depend on its degree of control over the workplace.',
+      },
+      {
+        q: 'Should care staff wear back support belts for lifting?',
+        a: 'The DOSH Guidelines for Manual Handling at Workplace 2018 do not recommend back supports unless the employee is advised and supervised by the treating physician. They cite the lack of scientific evidence, reduced mobility and a false sense of security.',
+      },
+      {
+        q: 'Is a "no lifting" policy enough?',
+        a: 'Not by itself. The UK Health and Safety Executive says an across-the-board no lifting policy overlooks the needs of the individual. It asks for a suitable and sufficient risk assessment for each person who needs help with moving and handling.',
+      },
+    ],
+    related: ['iso-9001-vs-iso-14001-vs-iso-45001', 'iso-9001-home-medical-equipment-rental'],
   },
 ]
 
