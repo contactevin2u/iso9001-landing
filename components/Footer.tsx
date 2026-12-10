@@ -88,6 +88,11 @@ export default function Footer({ locale = 'en' }: { locale?: Locale }) {
                 </Link>
               </li>
               <li>
+                <Link href="/hrd-corp-claimable-training" className="hover:text-white transition-colors">
+                  HRD Corp Claimable Training
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog" className="hover:text-white transition-colors">
                   ISO 9001 Blog
                 </Link>
