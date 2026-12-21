@@ -4,6 +4,7 @@ import Script from 'next/script'
 import './globals.css'
 import StructuredData from '@/components/StructuredData'
 import GclidTracker from '@/components/GclidTracker'
+import { GA4_ID } from '@/lib/analytics'
 
 const plexSans = IBM_Plex_Sans({
   subsets: ['latin'],
@@ -114,8 +115,9 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'AW-795120559');
-            gtag('config', 'G-CZ31QYXLKK'); // GA4 (provisioned 2026-07-12)
+            gtag('config', '${GA4_ID}');
+            // Route Ads events individually. A broad Ads config also starts hospital-bed GA4.
+            gtag('event', 'page_view', { send_to: 'AW-795120559' });
           `}
         </Script>
       </head>
