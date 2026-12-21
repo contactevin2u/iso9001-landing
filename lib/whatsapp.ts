@@ -1,11 +1,6 @@
 import type { MouseEvent } from 'react'
 import { getWhatsAppUrlWithBeacon } from '@/lib/beacon'
-
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void
-  }
-}
+import { reportContact } from '@/lib/analytics'
 
 const WHATSAPP_CONVERSION = 'AW-795120559/_Jh2CNeQw-ADEK-nkvsC'
 
@@ -18,6 +13,7 @@ const WHATSAPP_CONVERSION = 'AW-795120559/_Jh2CNeQw-ADEK-nkvsC'
  * chats than on the plain-link device site; google-ads-analysis FINDINGS, Sep 18 2026).
  */
 export function reportWhatsAppConversion(): void {
+  reportContact('whatsapp')
   try {
     window.gtag?.('event', 'conversion', { send_to: WHATSAPP_CONVERSION, value: 1.0, currency: 'MYR' })
   } catch {
