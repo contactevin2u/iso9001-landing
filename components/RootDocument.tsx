@@ -1,24 +1,9 @@
-import { IBM_Plex_Sans, Source_Serif_4 } from 'next/font/google'
 import Script from 'next/script'
-import '@/app/globals.css'
 import StructuredData from '@/components/StructuredData'
 import GclidTracker from '@/components/GclidTracker'
 import { GA4_ID } from '@/lib/analytics'
 import { langTag, type Locale } from '@/lib/i18n/config'
-
-const plexSans = IBM_Plex_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
-  variable: '--font-sans',
-})
-
-const sourceSerif = Source_Serif_4({
-  subsets: ['latin'],
-  weight: ['600', '700'],
-  display: 'swap',
-  variable: '--font-serif',
-})
+import { plexSans, sourceSerif } from '@/lib/fonts'
 
 /** The <html> and <body> every page shares, in the page's own language. */
 export default function RootDocument({
