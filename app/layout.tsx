@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
-// Loaded here so the 404 page, which sits outside the language groups, gets the font CSS too.
-import '@/lib/fonts'
 
 export const viewport: Viewport = {
   width: 'device-width',
