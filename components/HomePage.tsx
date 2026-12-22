@@ -27,7 +27,7 @@ export default function HomePage({ locale, t }: { locale: Locale; t: HomeDict })
   const siteDate = locale === 'en' ? SITE_LAST_UPDATED : formatDate(locale, SITE_LAST_UPDATED_ISO)
 
   return (
-    // The root layout sets <html lang="en-MY">; translated homepages mark their content here.
+    // <html lang> comes from the language's root layout; this repeats it on the content.
     <div lang={locale === 'en' ? undefined : langTag[locale]}>
       <a href="#main-content" className="skip-nav">
         {chrome[locale].skipToContent}

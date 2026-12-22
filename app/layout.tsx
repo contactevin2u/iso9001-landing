@@ -1,24 +1,4 @@
 import type { Metadata, Viewport } from 'next'
-import { IBM_Plex_Sans, Source_Serif_4 } from 'next/font/google'
-import Script from 'next/script'
-import './globals.css'
-import StructuredData from '@/components/StructuredData'
-import GclidTracker from '@/components/GclidTracker'
-import { GA4_ID } from '@/lib/analytics'
-
-const plexSans = IBM_Plex_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
-  variable: '--font-sans',
-})
-
-const sourceSerif = Source_Serif_4({
-  subsets: ['latin'],
-  weight: ['600', '700'],
-  display: 'swap',
-  variable: '--font-serif',
-})
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -96,36 +76,12 @@ export const metadata: Metadata = {
   },
 }
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
-  return (
-    <html lang="en-MY" className={`${plexSans.variable} ${sourceSerif.variable}`}>
-      <head>
-        <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-795120559"
-          strategy="afterInteractive"
-        />
-        <Script id="google-ads-gtag" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GA4_ID}');
-            // Route Ads events individually. A broad Ads config also starts hospital-bed GA4.
-            gtag('event', 'page_view', { send_to: 'AW-795120559' });
-          `}
-        </Script>
-      </head>
-      <body className={`${plexSans.className} bg-white text-gray-900`}>
-        <StructuredData />
-        <GclidTracker />
-        {children}
-      </body>
-    </html>
-  )
+/**
+ * Passes children straight through: <html> and <body> come from
+ * components/RootDocument, rendered by app/(en), app/(ms) and app/(zh), so each
+ * language's static HTML carries its own <html lang>. A page added outside
+ * those groups would have no <html>.
+ */
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return children
 }
