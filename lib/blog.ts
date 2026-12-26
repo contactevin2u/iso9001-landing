@@ -908,7 +908,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'hierarchy of controls patient transfer',
     ],
     published: '2026-12-10',
-    updated: '2026-12-10',
+    updated: '2026-12-26',
     summary: [
       'DOSH defines manual handling as force exerted by a person in lifting, lowering, pushing, pulling, carrying, holding or restraining a person, animal or object, so moving a patient is a manual handling task in the same sense as moving a carton.',
       'Since 1 June 2024 the Occupational Safety and Health Act 1994 applies to all places of work in Malaysia, with three exclusions, and section 18B requires every employer to conduct a risk assessment and to implement the risk control it shows is needed.',
@@ -995,7 +995,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        p: 'HSG220 also warns that a resident\'s needs and abilities can change over the course of a day, and that care homes have significant "non-people" handling risks in the laundry, kitchen, stores, cleaning and maintenance. The same applies to equipment that travels with a patient. Pushing a wheelchair is a pushing and pulling task. Taking someone to a clinic appointment means folding a wheelchair and lifting it into a vehicle, so the weight of the chair and how it folds belong in the assessment; a [lightweight folding electric wheelchair](https://travelwheelchair.my/) is one type sold for car-boot travel. A cylinder supplied under an [oxygen cylinder rental](https://sewamesinoksigen.my/products/oxygen-cylinder-rental/) arrangement is a load too, whenever staff carry or reposition it. (Both sites are run by AA Alive Sdn Bhd, the company behind this site.)',
+        p: 'HSG220 also warns that a resident\'s needs and abilities can change over the course of a day, and that care homes have significant "non-people" handling risks in the laundry, kitchen, stores, cleaning and maintenance. The same applies to equipment that travels with a patient. Pushing a wheelchair is a pushing and pulling task. Taking someone to a clinic appointment means folding a wheelchair and lifting it into a vehicle, so the weight of the chair and how it folds belong in the assessment; a [lightweight folding electric wheelchair](https://travelwheelchair.my/) is one type sold for car-boot travel. A cylinder supplied under an [oxygen cylinder rental](https://sewamesinoksigen.my/products/oxygen-cylinder-rental/) arrangement is a load too, whenever staff carry or reposition it. (Both linked pages are in Malay, on sites run by AA Alive Sdn Bhd, the company behind this site.)',
       },
       { h2: 'The hierarchy of controls applied to transfers' },
       {
@@ -1014,7 +1014,10 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       },
       {
-        p: 'HSE\'s list of equipment a care provider may need includes hoists, slings of different types and sizes, slide sheets, transfer boards, turntables, electric profiling beds, wheelchairs, handling belts, lifting cushions and bed levers. Several of these come in versions for home use. [Patient transfer chairs and hoists](https://transferchair.my/) are sold or rented for moving a person between bed, wheelchair, toilet and car, and this guide to the [electric hospital bed](https://www.katil-hospital-bed.my/en/electric-hospital-bed/) explains what the motors on home-care beds move. Where a person can control a powered chair, the carer no longer pushes, and [electric wheelchair rental](https://ewheelchair.my/en/electric-wheelchair-rental-malaysia) is one way to meet a short-term need. (These sites are also run by AA Alive Sdn Bhd, the company behind this site.)',
+        p: 'HSE\'s list of equipment a care provider may need includes hoists, slings of different types and sizes, slide sheets, transfer boards, turntables, electric profiling beds, wheelchairs, handling belts, lifting cushions and bed levers. Several of these come in versions for home use. [Patient transfer chairs and hoists](https://transferchair.my/) are made for moving a person between bed, wheelchair, toilet and car, and a hoist can be rented as well as bought. For a person who is hoisted, HSE says the risk assessment and care plan should specify which hoist to use for which task, and the type and size of sling. A side-by-side comparison of [electric and hydraulic patient hoists](https://yaya.med/en/patient-transfer) shows what changes for the carer: one lifts at the press of a button, the other is worked with a pump lever.',
+      },
+      {
+        p: 'For care given in bed, this guide to the [electric hospital bed](https://www.katil-hospital-bed.my/en/electric-hospital-bed/) explains what the motors do: raise the backrest, lift the knees and change the height of the bed. Where a person can control a powered chair, the carer no longer pushes, and [electric wheelchair rental](https://ewheelchair.my/en/electric-wheelchair-rental-malaysia) is one way to meet a short-term need. (The four sites linked in this section are also run by AA Alive Sdn Bhd, the company behind this site. The transfer chair site is in Malay.)',
       },
       {
         p: 'Three cautions from the same sources. HSE says equipment should be introduced only after an assessment and used in accordance with the care plan and the manufacturer\'s instructions. It also says an across-the-board "no lifting" policy overlooks the needs of the individual and the benefit to them of appropriate help with mobility. And new equipment brings new hazards: HSG220 notes that electric profiling beds are significantly heavier than standard beds, that cables can be damaged or become a trip hazard, and that people can be trapped in moving parts. That is what clause 8.1.3, management of change, is for. The DOSH guidelines make the same point about powered equipment in general: it must be combined with employee training, a maintenance programme and compliance with safety precautions.',
